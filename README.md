@@ -1,29 +1,43 @@
 # BaxPlus
 
-## دانلود
+## 📥 دانلود و نصب | فارسی
 
-به صفحهٔ [نسخه‌ها](https://github.com/rezaafallah/BaxPlus/releases) بروید و فایل مناسب سیستم خود را دانلود کنید:
+برای دانلود آخرین نسخهٔ برنامه، به صفحهٔ [دانلود نسخه‌ها (Releases)](https://github.com/rezaafallah/BaxPlus/releases) مراجعه کنید و فایل مناسب سیستم‌عامل خود را دانلود کنید.
 
-- **ویندوز:** فایل نصب با پسوند `.exe`
-- **لینوکس:** فایل با پسوند `.AppImage`
-- **مک:** فایل `.dmg` مناسب پردازندهٔ Apple Silicon یا Intel
+### سیستم‌عامل‌های پشتیبانی‌شده
 
-در لینوکس، ابتدا به فایل اجازهٔ اجرا بدهید:
+| سیستم‌عامل | فرمت فایل | توضیحات |
+|---|---|---|
+| Windows | `.exe` | فایل نصب ویندوز |
+| Linux | `.AppImage` | نسخه قابل اجرا در لینوکس |
+| macOS | `.dmg` | نسخه مخصوص Apple Silicon یا Intel |
+
+### اجرای برنامه در لینوکس
+
+پس از دانلود فایل AppImage، ترمینال را در پوشهٔ دانلود باز کنید و دستورات زیر را اجرا کنید:
 
 ```bash
 chmod +x BaxPlus-*.AppImage
 ./BaxPlus-*.AppImage
 ```
 
-## Download
+---
 
-Visit the [Releases page](https://github.com/rezaafallah/BaxPlus/releases) and download the file for your system:
+## 📥 Download & Installation | English
 
-- **Windows:** the `.exe` installer
-- **Linux:** the `.AppImage` file
-- **macOS:** the `.dmg` for Apple Silicon or Intel
+To download the latest version of **BaxPlus**, visit the [Releases page](https://github.com/rezaafallah/BaxPlus/releases) and download the file for your operating system.
 
-On Linux, make the file executable before running it:
+### Supported Platforms
+
+| Operating System | File Format | Description |
+|---|---|---|
+| Windows | `.exe` | Windows installer |
+| Linux | `.AppImage` | Portable Linux application |
+| macOS | `.dmg` | Available for Apple Silicon and Intel Macs |
+
+### Running on Linux
+
+After downloading the AppImage file, open a terminal in the download directory and run:
 
 ```bash
 chmod +x BaxPlus-*.AppImage
