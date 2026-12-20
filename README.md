@@ -1,31 +1,54 @@
 # BaxPlus
 
-## دانلود
+**BaxPlus** — دریافت و نصب برنامه
 
-به صفحهٔ [نسخه‌ها](https://github.com/rezaafallah/BaxPlus/releases) بروید و فایل مناسب سیستم خود را دانلود کنید:
+## 📥 دانلود و نصب | فارسی
 
-- **ویندوز:** فایل نصب با پسوند `.exe`
-- **لینوکس:** فایل با پسوند `.AppImage`
-- **مک:** فایل `.dmg` مناسب پردازندهٔ Apple Silicon یا Intel
+برای دانلود آخرین نسخه، به صفحهٔ [انتشار نسخه‌ها (Releases)](https://github.com/rezaafallah/BaxPlus/releases) مراجعه کنید و فایل متناسب با سیستم‌عامل خود را دانلود کنید.
 
-در لینوکس، ابتدا به فایل اجازهٔ اجرا بدهید:
+### سیستم‌عامل‌های پشتیبانی‌شده
+
+| سیستم‌عامل | فرمت فایل | توضیحات |
+|---|---|---|
+| Windows | `.exe` | فایل نصب ویندوز |
+| Linux | `.AppImage` | نسخه قابل اجرا در لینوکس |
+| macOS | `.dmg` | نسخه مخصوص Apple Silicon یا Intel |
+
+### اجرای برنامه در لینوکس
+
+پس از دانلود فایل AppImage، ترمینال را در پوشهٔ دانلود باز کنید و دستورات زیر را اجرا کنید:
+
+```bash
+chmod +x BaxPlus-*.AppImage
+./BaxPlus-*.AppImage
+```
+
+---
+
+## 📥 Download & Installation | English
+
+To download the latest version of **BaxPlus**, visit the [Releases page](https://github.com/rezaafallah/BaxPlus/releases) and choose the file that matches your operating system.
+
+### Supported Platforms
+
+| Operating System | File Format | Description |
+|---|---|---|
+| Windows | `.exe` | Windows installer |
+| Linux | `.AppImage` | Portable Linux application |
+| macOS | `.dmg` | Available for Apple Silicon and Intel Macs |
+
+### Running on Linux
+
+After downloading the AppImage file, open a terminal in the download directory and run:
 
 ```bash
 chmod +x BaxPlus-*.AppImage
 ./BaxPlus-*.AppImage
 ```
 
-## Download
+---
 
-Visit the [Releases page](https://github.com/rezaafallah/BaxPlus/releases) and download the file for your system:
+## 🔗 Project Links
 
-- **Windows:** the `.exe` installer
-- **Linux:** the `.AppImage` file
-- **macOS:** the `.dmg` for Apple Silicon or Intel
-
-On Linux, make the file executable before running it:
-
-```bash
-chmod +x BaxPlus-*.AppImage
-./BaxPlus-*.AppImage
-```
+- **GitHub Repository:** [BaxPlus](https://github.com/amiralitaheri-it/BaxPlus)
+- **Download Latest Version:** [GitHub Releases](https://github.com/rezaafallah/BaxPlus/releases)
