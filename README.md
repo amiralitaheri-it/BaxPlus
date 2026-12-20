@@ -43,10 +43,3 @@ After downloading the AppImage file, open a terminal in the download directory a
 chmod +x BaxPlus-*.AppImage
 ./BaxPlus-*.AppImage
 ```
-
----
-
-## 🔗 Project Links
-
-- **GitHub Repository:** https://github.com/amiralitaheri-it/BaxPlus
-- **Releases & Downloads:** https://github.com/rezaafallah/BaxPlus/releases
