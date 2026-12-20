@@ -1,10 +1,8 @@
 # BaxPlus
 
-**BaxPlus** — دریافت و نصب برنامه
-
 ## 📥 دانلود و نصب | فارسی
 
-برای دانلود آخرین نسخه، به صفحهٔ [انتشار نسخه‌ها (Releases)](https://github.com/rezaafallah/BaxPlus/releases) مراجعه کنید و فایل متناسب با سیستم‌عامل خود را دانلود کنید.
+برای دانلود آخرین نسخهٔ برنامه، به صفحهٔ [دانلود نسخه‌ها (Releases)](https://github.com/rezaafallah/BaxPlus/releases) مراجعه کنید و فایل مناسب سیستم‌عامل خود را دانلود کنید.
 
 ### سیستم‌عامل‌های پشتیبانی‌شده
 
@@ -27,7 +25,7 @@ chmod +x BaxPlus-*.AppImage
 
 ## 📥 Download & Installation | English
 
-To download the latest version of **BaxPlus**, visit the [Releases page](https://github.com/rezaafallah/BaxPlus/releases) and choose the file that matches your operating system.
+To download the latest version of **BaxPlus**, visit the [Releases page](https://github.com/rezaafallah/BaxPlus/releases) and download the file for your operating system.
 
 ### Supported Platforms
 
@@ -50,5 +48,5 @@ chmod +x BaxPlus-*.AppImage
 
 ## 🔗 Project Links
 
-- **GitHub Repository:** [BaxPlus](https://github.com/amiralitaheri-it/BaxPlus)
-- **Download Latest Version:** [GitHub Releases](https://github.com/rezaafallah/BaxPlus/releases)
+- **GitHub Repository:** https://github.com/amiralitaheri-it/BaxPlus
+- **Releases & Downloads:** https://github.com/rezaafallah/BaxPlus/releases
